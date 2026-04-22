@@ -1,0 +1,7 @@
+flask
+flask-cors
+requests
+pyodbc
+paramiko
+PyQt6
+reportlab
